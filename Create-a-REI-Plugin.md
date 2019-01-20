@@ -9,7 +9,7 @@ dependencies {
 }
 ```
 ### Create a folder in the resource folder named "plugins"
-### Create a file called `rei.plugin.json`
+### Create a file called `rei.plugin.json` in the plugins folder
 View [default plugin here](https://github.com/shedaniel/RoughlyEnoughItems/blob/1.14/src/main/resources/plugins/rei.plugin.json).
 The class should be implementing the IRecipePlugin class. One mod can contain multiple plugins.
 
