@@ -23,7 +23,7 @@ Override `registerRecipes` to register actual recipes by
 RecipeHelper.registerRecipe(Identifier of the category, IRecipeDisplay);
 ```
 Override `registerSpeedCraft` to change the Speed Craft settings<br>
-**Remove the `+` button by:** `RecipeHelper.registerSpeedCraftButtonArea(Identifier of the category, null);`
+**Remove the `+` button by:** `RecipeHelper.registerSpeedCraftButtonArea(Identifier of the category, null);`<br>
 **Change the `+` button dimension by:** `RecipeHelper.registerSpeedCraftButtonArea(Identifier of the category, Provider of the dimension);`
 
 And I really can't demo other methods, you can view [REI Default](https://github.com/shedaniel/RoughlyEnoughItems/blob/1.14/src/main/java/me/shedaniel/rei/plugin/DefaultPlugin.java) and [REI Addons](https://github.com/shedaniel/REIAddons/blob/master/src/main/java/me/shedaniel/reiaddons/AddonsPlugin.java) to copy it :)
