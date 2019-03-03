@@ -2,11 +2,10 @@
 ```
 repositories {
     maven { url 'https://jitpack.io' }
-    maven { url "https://tehnut.info/maven/" }
+    maven { url "https://minecraft.curseforge.com/api/maven"}
 }
 dependencies {
-    //If it shows "Read timed out", wait for 3-5 minutes to let it compile and refresh and it should give you the latest build
-    modCompile 'com.github.shedaniel:RoughlyEnoughItems:2.1.0.43'
+    modCompile 'roughly-enough-items:RoughlyEnoughItems:2.3.1.53'
     
     //For your plugin to get loaded
     modCompile "info.tehnut.pluginloader:plugin-loader:1.14-1.0.6-8"
