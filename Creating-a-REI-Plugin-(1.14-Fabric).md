@@ -1,7 +1,7 @@
 ### Add this into your build.gradle
 ```
 repositories {
-    maven { url 'https://jitpack.io' }
+    maven { url "https://tehnut.info/maven/" }
     maven { url "https://minecraft.curseforge.com/api/maven"}
 }
 dependencies {
