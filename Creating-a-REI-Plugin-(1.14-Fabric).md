@@ -5,6 +5,7 @@ repositories {
     maven { url "https://minecraft.curseforge.com/api/maven"}
 }
 dependencies {
+    compile "blue.endless:jankson:1.1.0"
     modCompile "cloth:Cloth:0.1.5.16"
     modCompile 'roughly-enough-items:RoughlyEnoughItems:2.5.1.75'
     
