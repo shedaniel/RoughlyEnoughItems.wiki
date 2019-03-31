@@ -5,7 +5,8 @@ repositories {
     maven { url "https://minecraft.curseforge.com/api/maven"}
 }
 dependencies {
-    modCompile 'roughly-enough-items:RoughlyEnoughItems:2.3.1.53'
+    modCompile "cloth:Cloth:0.1.5.16"
+    modCompile 'roughly-enough-items:RoughlyEnoughItems:2.5.1.75'
     
     //For your plugin to get loaded
     modCompile "info.tehnut.pluginloader:plugin-loader:1.14-1.0.6-8"
