@@ -1,34 +1,39 @@
 ### Add this into your build.gradle
 ```
 repositories {
-    maven { url "https://tehnut.info/maven/" }
     maven { url "https://minecraft.curseforge.com/api/maven"}
 }
 dependencies {
+    modCompile 'roughly-enough-items:RoughlyEnoughItems:2.7.1.84'
+    modCompile "net.fabricmc:fabric:0.2.6.121"
     compile "blue.endless:jankson:1.1.0"
-    modCompile "cloth:Cloth:0.1.5.16"
-    modCompile 'roughly-enough-items:RoughlyEnoughItems:2.5.1.75'
-    
-    //For your plugin to get loaded
-    modCompile "info.tehnut.pluginloader:plugin-loader:1.14-1.0.6-8"
+    modCompile "cloth:Cloth:0.3.1.23"
+    modCompile "cloth-config:ClothConfig:0.1.1.5"
 }
 ```
-### Create a folder in the resource folder named "plugins"
-### Create a file called `roughlyenoughitems.plugin.json` in the plugins folder
-View [default plugin here](https://github.com/shedaniel/RoughlyEnoughItems/blob/1.14/src/main/resources/plugins/roughlyenoughitems.plugin.json).
-The class should be implementing the IRecipePlugin class. One mod can contain multiple plugins.
-
-### Coding the IRecipePlugin class
+### Add `"roughlyenoughitems:plugins"` into fabric.mod.json
+Example: 
+```
+"roughlyenoughitems:plugins": [
+      {
+        "id": "addons_plugin",
+        "class": "me.shedaniel.reiaddons.AddonsPlugin"
+      }
+]
+```
+Optionally, you can add `namespace` or it will just use your modid.
+### Coding the REIPlugin class
 Override `registerPluginCategories` to register categories by 
 ```java
-RecipeHelper.registerCategory(IRecipeCategory);
+registerCategory(IRecipeCategory);
 ```
-Override `registerRecipes` to register actual recipes by
+Override `registerRecipeDisplays` to register actual recipes by
 ```java
-RecipeHelper.registerRecipe(Identifier of the category, IRecipeDisplay);
+registerDisplay(Identifier of the category, RecipeDisplay);
 ```
-Override `registerSpeedCraft` to change the Speed Craft settings<br>
-**Remove the `+` button by:** `RecipeHelper.registerSpeedCraftButtonArea(Identifier of the category, null);`<br>
-**Change the `+` button dimension by:** `RecipeHelper.registerSpeedCraftButtonArea(Identifier of the category, Provider of the dimension);`
+Override `registerOthers` to change the other settings<br>
+**Change the `+` button dimension to Bottom Right by:** `registerDefaultSpeedCraftButtonArea(Identifier of the category);`
+**Change the `+` button dimension by:** `registerSpeedCraftFunctional(Identifier of the category, Provider of the dimension);`
+**Change visibility of a display by:** `registerRecipeVisibilityHandler`
 
 And I really can't demo other methods, you can view [REI Default](https://github.com/shedaniel/RoughlyEnoughItems/blob/1.14/src/main/java/me/shedaniel/rei/plugin/DefaultPlugin.java) and [REI Addons](https://github.com/shedaniel/REIAddons/blob/master/src/main/java/me/shedaniel/reiaddons/AddonsPlugin.java) to copy it :)
