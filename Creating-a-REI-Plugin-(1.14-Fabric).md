@@ -11,18 +11,17 @@ dependencies {
     modCompile "cloth-config:ClothConfig:0.1.1.5"
 }
 ```
-### Add `"roughlyenoughitems:plugins"` into fabric.mod.json
+### Add your plugin into fabric.mod.json
 Example: 
 ```
-"roughlyenoughitems:plugins": [
-      {
-        "id": "addons_plugin",
-        "class": "me.shedaniel.reiaddons.AddonsPlugin"
-      }
-]
+"entrypoints": {
+    "rei_plugins": [
+      "me.shedaniel.rei.plugin.DefaultPlugin"
+    ]
+},
 ```
-Optionally, you can add `namespace` or it will just use your modid.
-### Coding the REIPlugin class
+### Coding the REIPluginEntry class
+Override `getPluginIdentifier()`
 Override `registerPluginCategories` to register categories by 
 ```java
 registerCategory(IRecipeCategory);
