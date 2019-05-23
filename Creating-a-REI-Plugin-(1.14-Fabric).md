@@ -1,14 +1,7 @@
 ### Add this into your build.gradle
 ```
-repositories {
-    maven { url "https://minecraft.curseforge.com/api/maven"}
-}
 dependencies {
-    modCompile 'roughly-enough-items:RoughlyEnoughItems:2.7.1.84'
-    modCompile "net.fabricmc:fabric:0.2.6.121"
-    compile "blue.endless:jankson:1.1.0"
-    modCompile "cloth:Cloth:0.3.1.23"
-    modCompile "cloth-config:ClothConfig:0.1.1.5"
+    modCompile "me.shedaniel:RoughlyEnoughItems:2.9.1+build.116"
 }
 ```
 ### Add your plugin into fabric.mod.json
