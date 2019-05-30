@@ -1,7 +1,7 @@
 ### Add this into your build.gradle
 ```
 dependencies {
-    modCompile "me.shedaniel:RoughlyEnoughItems:2.9.1+build.116"
+    modCompile "me.shedaniel:RoughlyEnoughItems:2.9.1+build.122"
 }
 ```
 ### Add your plugin into fabric.mod.json
