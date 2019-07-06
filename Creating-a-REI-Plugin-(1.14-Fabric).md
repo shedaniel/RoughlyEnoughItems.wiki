@@ -1,5 +1,8 @@
 ### Add this into your build.gradle
 ```
+repositories {
+    maven { url "https://minecraft.curseforge.com/api/maven" }
+}
 dependencies {
     modCompile "me.shedaniel:RoughlyEnoughItems:2.9.1+build.122"
 }
