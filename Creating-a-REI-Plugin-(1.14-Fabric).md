@@ -4,7 +4,7 @@ repositories {
     maven { url "https://minecraft.curseforge.com/api/maven" }
 }
 dependencies {
-    modCompile "me.shedaniel:RoughlyEnoughItems:2.9.1+build.122"
+    modCompile "me.shedaniel:RoughlyEnoughItems:2.9.6+build.138"
 }
 ```
 ### Add your plugin into fabric.mod.json
