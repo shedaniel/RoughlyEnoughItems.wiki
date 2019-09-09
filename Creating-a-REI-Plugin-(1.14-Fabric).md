@@ -4,14 +4,14 @@ repositories {
     maven { url "https://minecraft.curseforge.com/api/maven" }
 }
 dependencies {
-    modCompile "me.shedaniel:RoughlyEnoughItems:2.9.6+build.138"
+    modCompile "me.shedaniel:RoughlyEnoughItems:3.1.3+build.15"
 }
 ```
 ### Add your plugin into fabric.mod.json
 Example: 
 ```
 "entrypoints": {
-    "rei_plugins": [
+    "rei_plugins_v0": [
       "me.shedaniel.rei.plugin.DefaultPlugin"
     ]
 },
