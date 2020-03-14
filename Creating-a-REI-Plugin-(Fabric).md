@@ -1,10 +1,8 @@
 ### Add this into your build.gradle
 ```
 repositories {
-    maven { url "https://minecraft.curseforge.com/api/maven" }
-}
 dependencies {
-    modCompile "me.shedaniel:RoughlyEnoughItems:3.1.3+build.15"
+    modCompile "me.shedaniel:RoughlyEnoughItems:3.6.4"
 }
 ```
 ### Add your plugin into fabric.mod.json
