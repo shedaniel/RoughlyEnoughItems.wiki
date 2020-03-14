@@ -1,6 +1,5 @@
 ### Add this into your build.gradle
 ```
-repositories {
 dependencies {
     modCompile "me.shedaniel:RoughlyEnoughItems:3.6.4"
 }
